@@ -1,12 +1,11 @@
 <div align="center">
-  <img width="100%" src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&reversal=true">
+  <img width="100%" src="assets/banner.gif"><img width="100%" src="assets/wave-header.svg">
 </div>
+<h1 align="center"><b>Hi, I'm Etienne Hernández </b><img src="assets/hi.gif" width="35"></h1>
 
-<h1 align="center"><b>Hi, I'm Etienne Hernandez </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+### <img src="assets/about-me.gif" width="30px"> About me
 
-### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="30px"> About me
-
-<img align="right" src="https://media.giphy.com/media/vyW0JYKc0aANVlDZXG/giphy.gif" width="220px" hspace="20" vspace="10">
+<img align="right" src="assets/pinguino.gif" width="250px" hspace="20">
 
 I am a Computer Science Engineering student at BUAP, currently halfway through my degree. I am expanding my knowledge in both front-end and back-end development. I love to learn and build something new, productive, innovative and creative.
 - 🌱 I’m currently learning ...
@@ -81,6 +80,10 @@ I am a Computer Science Engineering student at BUAP, currently halfway through m
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=hernandezordaze@gmail.com"><img src="https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 </p>
 
+---
+
+**Last Edited on: 08/Dec/2026**
+
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&section=footer">
+  <img width="100%" src="assets/wave-footer.svg">
 </div>
